@@ -23,6 +23,12 @@ See [architecture.mmd](assets/diagrams/architecture.mmd). The app uses Python, p
 
 ![Application screenshot](assets/screenshots/application.png)
 
+*Overview: synthetic financial-resilience controls, household metrics, and stress comparisons.*
+
+![Data exploration](assets/screenshots/02_analytical_workflow.png)
+
+*Data exploration: compares synthetic resilience measures across the simulated population.*
+
 ## Repository structure
 
 `app.py` contains the interactive UI; `src/model.py` simulates cash flows, fits the mixture, and computes transitions and stress scenarios; `tests/` validates reproducibility and scenario invariants; `docs/` contains data, technical, model-card, and user documentation.
